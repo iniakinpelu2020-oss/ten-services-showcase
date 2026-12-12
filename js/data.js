@@ -1,1 +1,1 @@
-PLACEHOLDER_WILL_UPDATE
+/* PLACEHOLDER - will be replaced */
